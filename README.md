@@ -20,7 +20,7 @@ chinese-ancient-architecture/
 ├── gallery.html          地域流派（栅格图鉴、灯箱、五个流派）
 ├── visit.html            游赏指南（参访表、观察法、预约表单）
 ├── defense.html          答辩演示（8 页幻灯片在线逐页浏览，不进主导航）
-├── ai.txt                本项目使用过的全部 AI 提示词与使用声明
+├── ai.txt                本项目使用过的全部 AI 提示词（纯文本原始记录）
 ├── README.md             本文件
 ├── css/
 │   ├── style.css         全站统一样式（含注释分区，共 17 个小节）
@@ -32,7 +32,9 @@ chinese-ancient-architecture/
 ├── video/
 │   └── demo.mp4          讲解视频（含字幕与配乐，约 2 分 50 秒）
 └── files/
-    └── yingzao-defense.pptx  答辩演示原文件，网页内可直接下载
+    ├── yingzao-defense.pptx  答辩演示原文件，网页内可直接下载
+    ├── ai-prompts.docx       AI 使用与提示词记录（Word，正式提交版，7 页）
+    └── ai-prompts.pdf        同上，PDF 版，手机与浏览器可直接打开
 ```
 
 命名规范：页面与资源全部使用英文小写与短横线，不使用中文文件名，避免部署到
@@ -65,6 +67,7 @@ GitHub Pages 后出现链接失效或乱码。
 | JavaScript 交互 | 导航变色、移动菜单、渐显、数字增长、灯箱、音乐开关、表单校验、回到顶部 |
 | 代码规范 | 统一缩进、分区注释、中文注释说明设计意图 |
 | 答辩 PPT（加分项） | `defense.html` 在线逐页浏览八页幻灯片，`files/yingzao-defense.pptx` 提供原文件下载，首页影像区下方有入口 |
+| AI 提示词文档 | `files/ai-prompts.docx` / `files/ai-prompts.pdf`（正式文档，7 页），纯文本原始记录见 `ai.txt` |
 
 ---
 
