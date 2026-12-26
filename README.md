@@ -2,7 +2,7 @@
 
 > 一榫一卯见天地，一瓦一檐藏春秋
 
-**在线访问**：<https://HX999-A.github.io/web/>
+**在线访问**：<https://hx999-a.github.io/web/>
 **代码仓库**：<https://github.com/HX999-A/web>
 
 一个以**中国古建筑**为主题的传统文化科普站点，共 5 个页面，纯手写 HTML / CSS / JavaScript，
@@ -13,7 +13,7 @@
 ## 一、目录结构
 
 ```
-chinese-ancient-architecture/
+web/                      （GitHub 仓库名，站点即仓库根目录）
 ├── index.html            首页（主视觉、三大特征、数据、图鉴、影像、答辩入口）
 ├── history.html          千年营造（时间轴、历代年表、营造法式）
 ├── structure.html        榫卯斗拱（浮动图文、SVG 线稿、屋顶形制表、术语）
@@ -98,11 +98,16 @@ python -m http.server 8000
 
 ---
 
-## 五、部署到 GitHub Pages
+## 五、部署到 GitHub Pages（已完成的配置）
 
-1. 新建仓库 `chinese-ancient-architecture`，把本文件夹**里**的内容（不是外层文件夹）上传到仓库根目录。
+仓库地址：`https://github.com/HX999-A/web`，Pages 从 `main` 分支的 `/ (root)` 发布，
+线上地址：`https://hx999-a.github.io/web/`。
+
+若要从零复现：
+
+1. 新建仓库，仓库名用 **`web`**（与老师登记表一致），把本文件夹**里**的内容（不是外层文件夹）上传到仓库根目录。
 2. 仓库 `Settings → Pages`：Source 选 `Deploy from a branch`，分支选 `main`，目录选 `/ (root)`，保存。
-3. 等待 1—2 分钟，得到形如 `https://用户名.github.io/chinese-ancient-architecture/` 的访问地址。
+3. 等待 1—2 分钟，得到形如 `https://用户名.github.io/web/` 的访问地址。
 4. 注意：GitHub 对单个文件有限制，`images` 目录已压缩到 2MB 以内，可直接上传。
 
 ---
